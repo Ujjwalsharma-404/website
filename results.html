@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Marks Status</title>
+<link rel="stylesheet" href="css/ssc.css">
+</head>
+<body>
+
+<header class="top-header">
+  <img src="images/logo.png">
+  <span>Staff Selection Commission</span>
+</header>
+
+<section class="marks">
+  <label>Examination Name</label>
+  <select id="exam">
+    <option>Select</option>
+    <option>CGL</option>
+    <option>CHSL</option>
+    <option>STENO</option>
+  </select>
+
+  <label>Examination Year</label>
+  <select id="year">
+    <option>Select</option>
+    <option>2024</option>
+    <option>2025</option>
+  </select>
+
+  <button onclick="viewMarks()">View Marks</button>
+</section>
+
+<div class="marks-card" id="marksCard">
+  <h3>Combined Graduate Level Examination, 2025</h3>
+
+  <h4>Candidate Details</h4>
+  <div class="details">
+    <p><b>Registration No:</b> 10010921820</p>
+    <p><b>Roll Number:</b> 8006000676</p>
+    <p><b>Name:</b> BODDUPALLI NAGA SAI SREE UJJWAL</p>
+    <p><b>Father's Name:</b> B PHANI KUMAR</p>
+    <p><b>Mother's Name:</b> B P N PRAGATHI</p>
+    <p><b>Gender:</b> MALE</p>
+    <p><b>Date of Birth:</b> 22-08-2005</p>
+    <p><b>Category:</b> EWS</p>
+  </div>
+
+  <h4>Score in Computer Based Examination (Tier-I / Paper-I)</h4>
+
+  <table>
+    <tr>
+      <th>General Intelligence & Reasoning</th>
+      <th>General Awareness</th>
+      <th>Quantitative Aptitude</th>
+      <th>English Comprehension</th>
+      <th>Raw Score</th>
+      <th>Normalized Score</th>
+    </tr>
+    <tr>
+      <td>45.5</td>
+      <td>16.5</td>
+      <td>44.5</td>
+      <td>41</td>
+      <td>147.5</td>
+      <td>149.64397</td>
+    </tr>
+  </table>
+
+  <div class="cutoff-box">
+    <p><b>Cut-Off Marks:</b> 152.91466</p>
+    <p class="status">Status: <span>NOT QUALIFIED</span></p>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

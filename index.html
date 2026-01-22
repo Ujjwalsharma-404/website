@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Home | Staff Selection Commission</title>
+<link rel="stylesheet" href="css/ssc.css">
+</head>
+<body>
+
+<!-- TOP HEADER -->
+<header class="top-header">
+  <img src="images/logo.png">
+  <span>Staff Selection Commission</span>
+
+  <button class="login-btn" onclick="openLogin()">Login / Register</button>
+</header>
+
+<!-- NAV BAR -->
+<nav class="nav-bar">
+  <a href="#">Home</a>
+  <a href="#">Chairman’s Message</a>
+  <a href="#">For Candidates</a>
+  <a href="#">Tender</a>
+  <a href="#">RTI</a>
+  <a href="#">About Us</a>
+</nav>
+
+<!-- HERO IMAGE -->
+<section class="hero">
+  <img src="images/banner.png" alt="SSC Building Banner">
+</section>
+
+<!-- SSC SCROLLING INFO BAR -->
+<div class="ssc-ticker">
+  <div class="ticker-content">
+    <span>
+      For inquiries or support, candidates can email: helpdesk-ssc@ssc.nic.in
+    </span>
+    <span>
+      Follow the Staff Selection Commission on X (formerly Twitter): @SSC_GoI
+    </span>
+    <span>
+      One Time Registration (OTR) for Scribe is live. Please click here to register.
+    </span>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<section class="home-content">
+
+  <div class="notice-board">
+  <h3>Notice Board <span>View All</span></h3>
+<div class="notice-item">
+  <div class="notice-date">
+    <span class="day">22</span>
+    <span class="mon">Jan</span>
+    <span class="yr">2026</span>
+  </div>
+
+  <div class="notice-text">
+    <span class="badge">New</span>
+    Declaration of Result – SSC CHSL Examination, 2025 (Tier-I)
+  </div>
+
+  <div class="notice-icons">
+    <span>142.3 KB</span>
+    <span class="pdf">PDF</span>
+    <span class="eye">👁</span>
+  </div>
+</div>
+  <div class="notice-item">
+    <div class="notice-date">
+      <span class="day">20</span>
+      <span class="mon">Jan</span>
+      <span class="yr">2026</span>
+    </div>
+
+    <div class="notice-text">
+      <span class="badge">New</span>
+      Information regarding the City of Examination and Admission Certificate
+      for candidates of Stenographer Grade ‘C’ and ‘D’ Examination, 2025
+    </div>
+
+    <div class="notice-icons">
+      <span>147.08 KB</span>
+      <span class="pdf">PDF</span>
+      <span class="eye">👁</span>
+    </div>
+  </div>
+
+  <div class="notice-item">
+    <div class="notice-date">
+      <span class="day">16</span>
+      <span class="mon">Jan</span>
+      <span class="yr">2026</span>
+    </div>
+
+    <div class="notice-text">
+      <span class="badge">New</span>
+      Self-Slot Selection for Computer Based Examination of MTS & Havaldar
+    </div>
+
+    <div class="notice-icons">
+      <span>23.64 KB</span>
+      <span class="pdf">PDF</span>
+      <span class="eye">👁</span>
+    </div>
+  </div>
+  
+
+
+</div>
+
+  <!-- QUICK LINKS -->
+  <div class="quick-links">
+    <h3>Quick Links</h3>
+
+    <div class="ql-grid">
+      <div class="ql">Apply</div>
+      <div class="ql">Admit Card</div>
+      <div class="ql">Answer Key</div>
+      <div class="ql" onclick="openLogin()">Result</div>
+    </div>
+
+    <h3>SSC Calendar</h3>
+    <div class="calendar">
+      <p><b>16 Mar</b> ASO Grade Examination</p>
+      <p><b>31 Mar</b> Selection Posts Examination</p>
+    </div>
+  </div>
+
+</section>
+
+<!-- LOGIN MODAL -->
+<div class="modal" id="loginModal">
+  <div class="modal-box">
+    <span class="close" onclick="closeLogin()">×</span>
+
+    <h3>Candidate Login</h3>
+
+    <label>Username (Registration Number)</label>
+    <input id="regno">
+
+    <label>Password</label>
+    <input type="password" id="password">
+
+    <div class="captcha-box">
+      <span id="captchaText"></span>
+      <button onclick="generateCaptcha()">↻</button>
+    </div>
+
+    <input id="captchaInput" placeholder="Enter Captcha">
+
+    <button class="submit-btn" onclick="login()">Login</button>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
